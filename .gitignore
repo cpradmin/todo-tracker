@@ -27,3 +27,9 @@ build/
 # Logs & temp
 *.log
 temp/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.env
+*.log
